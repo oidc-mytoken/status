@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.53%",
-    "time": 828,
-    "timeDay": 1484,
-    "timeWeek": 836,
-    "timeMonth": 659,
-    "timeYear": 769,
+    "time": 829,
+    "timeDay": 928,
+    "timeWeek": 856,
+    "timeMonth": 666,
+    "timeYear": 767,
     "dailyMinutesDown": {
       "2026-03-24": 60,
       "2026-07-05": 69,
@@ -29,16 +29,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/mytoken.data.kit.edu.ico",
     "slug": "mytoken-data-kit-edu",
     "status": "down",
-    "uptime": "99.53%",
-    "uptimeDay": "95.14%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.44%",
-    "time": 714,
-    "timeDay": 369,
-    "timeWeek": 654,
-    "timeMonth": 594,
-    "timeYear": 666,
+    "uptime": "99.38%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "84.69%",
+    "uptimeMonth": "96.48%",
+    "uptimeYear": "99.16%",
+    "time": 713,
+    "timeDay": 294,
+    "timeWeek": 598,
+    "timeMonth": 575,
+    "timeYear": 664,
     "dailyMinutesDown": {
       "2026-03-30": 62,
       "2026-05-02": 37,
@@ -50,7 +50,8 @@
       "2026-09-08": 526,
       "2026-10-23": 562,
       "2026-11-24": 322,
-      "2026-12-27": 70
+      "2026-12-28": 211,
+      "2026-12-27": 1332
     }
   }
 ]
